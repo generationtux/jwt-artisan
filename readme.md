@@ -63,8 +63,8 @@ for the available config options and their defaults.
 
 | Config       | Default         | Description                                                                                                                                                                             |
 | ------------ | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `JWT_SECRET` | _null_          | The secret key that will be used for sigining/validating tokens.                                                                                                                        |
-| `JWT_ALGO`   | _HS256_         | The algorithm to use for sigining tokens.                                                                                                                                               |
+| `JWT_SECRET` | _null_          | The secret key that will be used for signing/validating tokens.                                                                                                                        |
+| `JWT_ALGO`   | _HS256_         | The algorithm to use for signing tokens.                                                                                                                                               |
 | `JWT_LEEWAY` | _0_             | Seconds of leeway for validating timestamps to account for time differences between systems                                                                                             |
 | `JWT_INPUT`  | _token_         | By default we will look for the token in the `Authorization` header. If it's not found there, then this value will be used to search the sent input from the request to find the token. |
 | `JWT_HEADER` | _Authorization_ | By default the `Authorization` header key is used. This can be overridden with this value.                                                                                              |
@@ -74,7 +74,7 @@ _(see below for information on using the exception handler)_
 
 | Config                 | Default                                                        | Description                                                                          |
 | ---------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| `JWT_MESSAGE_ERROR`    | _There was an error while validating the authorization token._ | `500` A general error occured while working with the token.                          |
+| `JWT_MESSAGE_ERROR`    | _There was an error while validating the authorization token._ | `500` A general error occurred while working with the token.                          |
 | `JWT_MESSAGE_INVALID`  | _Authorization token is not valid._                            | `401` The provided token is invalid in some way: expired, mismatched signature, etc. |
 | `JWT_MESSAGE_NOTOKEN`  | _Authorization token is required._                             | `401` There was no token found with the request.                                     |
 | `JWT_MESSAGE_NOSECRET` | _No JWT secret defined._                                       | `500` Unable to find the JWT secret for validating/signing tokens.                   |
